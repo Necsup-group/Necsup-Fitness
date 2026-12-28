@@ -7,7 +7,7 @@
 
         $loginValid = isCurrentLoginValid();
         if (!$loginValid) {
-            redirectWithParam("../../necsup-id", "loginRedirectApp", "necsup-fitness");
+            redirectWithParam(getAppUrl("necsup-id"), "loginRedirectApp", "necsup-fitness");
         }
     ?>
 </head>
